@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<body>
+<!--Nav-->
+
+<nav th:fragment="navbar" class="bg-black w-full border-b border-gray-700">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+        <a th:href="@{https://casares.ec/}" class="flex items-center space-x-1 rtl:space-x-reverse">
+            <img src="https://cdn.prod.website-files.com/672d0f21281a311fd4542777/67472840d56adee8ef9ff214_logo-casares.avif" class="h-10" alt="casa res Logo" />
+            <span class="flex flex-col text-black-900 font-semibold">
+    <span class="text-xl">CASA RES</span>
+  </span>
+        </a>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+            <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+                <li>
+                    <a th:href="@{/inicio}" class="block py-2 px-3 text-green-800 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Inicio </a>
+                </li>
+
+                <li>
+                    <a th:href="@{/registros/registroMenu}"  class="block py-2 px-3 text-green-800 rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Registro de menú</a>
+                </li>
+
+                <li>
+                    <a th:href="@{/registros}" class="block py-2 px-3 text-green-800 rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Visualización de menú</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+</body>
+</html>
