@@ -40,9 +40,15 @@
 
     <div>
         <label for="categoria" class="block mb-2 text-sm font-medium text-gray-900">Categoría</label>
-        <input type="text" th:field="*{categoria}" id="categoria" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
-               placeholder="" required />
-        <p th:if="${#fields.hasErrors('categoria')}" th:errors="*{categoria}" class="mt-1 text-sm text-red-600"></p>
+        <select th:field="*{categoria}" id="categoria" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" required>
+            <option value="">Categorías</option>
+            <option value="Sopa">Sopa</option>
+            <option value="Entrada">Entrada</option>
+            <option value="Plato fuerte">Plato fuerte</option>
+            <option value="Postre">Postre</option>
+        </select>
+
+            <p th:if="${#fields.hasErrors('categoria')}" th:errors="*{categoria}" class="mt-1 text-sm text-red-600"></p>
     </div>
 
     <div>
@@ -51,11 +57,10 @@
                 class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" required>
             <option value="">Seleccione...</option>
             <option value="Disponible">Disponible</option>
-            <option value="No disponible">No disponible</option>
+            <option value="No disponible">No disponible </option>
         </select>
         <p th:if="${#fields.hasErrors('disponibilidad')}" th:errors="*{disponibilidad}" class="mt-1 text-sm text-red-600"></p>
     </div>
-
     <div>
         <button type="submit"
                 class="w-full text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center">Guardar</button>
